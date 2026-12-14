@@ -5,12 +5,12 @@
 class SauceConnect < Formula
   desc "Sauce Connect Proxy"
   homepage "https://docs.saucelabs.com/secure-connections/sauce-connect-5/"
-  version "5.5.7"
+  version "5.5.8"
   license "Proprietary"
 
   on_macos do
-    url "https://saucelabs.com/downloads/sauce-connect/5.5.7/sauce-connect-5.5.7_darwin.all.zip"
-    sha256 "19ddfa236362a4b770feee18f17a64df6261fb5b87a44ac55c185b3add2bba0c"
+    url "https://saucelabs.com/downloads/sauce-connect/5.5.8/sauce-connect-5.5.8_darwin.all.zip"
+    sha256 "8f6653f12727c37355ae3830f4775c478ac38c5e69fab11a70301e64a6ac4024"
 
     def install
       bin.install "sc"
@@ -23,8 +23,8 @@ class SauceConnect < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://saucelabs.com/downloads/sauce-connect/5.5.7/sauce-connect-5.5.7_linux.x86_64.tar.gz"
-        sha256 "9ce3471d2be02312271cc360b944d58ffca8fe32ac5bc2b82274970e693a0698"
+        url "https://saucelabs.com/downloads/sauce-connect/5.5.8/sauce-connect-5.5.8_linux.x86_64.tar.gz"
+        sha256 "0d7842816c281a1fd73efc3c68bec83b5c0f52e464da7f7344eaf7e5da7c5743"
 
         def install
           bin.install "sc"
@@ -36,8 +36,8 @@ class SauceConnect < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://saucelabs.com/downloads/sauce-connect/5.5.7/sauce-connect-5.5.7_linux.aarch64.tar.gz"
-        sha256 "b71c44f61679dc29e83db3fc3a2d7103bcdfee68c04115797c06e9c3ac97f5f1"
+        url "https://saucelabs.com/downloads/sauce-connect/5.5.8/sauce-connect-5.5.8_linux.aarch64.tar.gz"
+        sha256 "cb961eada6cdd86dafa625706516c2b8d27b517f7e523d5fd6da8fa01eda6780"
 
         def install
           bin.install "sc"
